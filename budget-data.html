@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget Workbook Tables</title>
+<meta name="claude:search" content="Study page for the Budget at a Glance 2026-27 Excel workbook: all five sheets (Budget at a Glance, deficit statistics and financing, receipts, expenditure of Government of India with major items, transfer of resources to states) as ruled tables with computed growth rates and shares, a receipts-versus-spending balance bar, and practice calculations.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>.bal{display:flex;height:46px;border-radius:6px;overflow:hidden;margin:6px 0 4px}.bal span{display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;white-space:nowrap;overflow:hidden;padding:0 4px}.keys{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;color:var(--mute)}.keys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}</style></head><body>
+<header class="top" id="top"></header>
+<div class="hero band"><div class="wrap">
+ <div class="ttl"><div class="src"><span>Source: 2026_budget_at_a_glance.xlsx</span><span>5 sheets, ₹ crore</span></div>
+ <h1>Budget workbook: every table, with growth and shares</h1>
+ <p>The Excel version of Budget at a Glance. Columns are 2024-25 Actuals, 2025-26 Budget Estimates (BE), 2025-26 Revised Estimates (RE) and 2026-27 BE. The last two columns here are added: growth of BE 2026-27 over RE 2025-26, and share of total.</p>
+ <button class="btn" id="done">Mark as studied</button></div>
+ <div class="pic"><h3>Where ₹53,47,315 crore comes from and goes, BE 2026-27</h3><div id="bal"></div>
+ <p class="cap">32% of spending is borrowed; interest alone (₹14.04 lakh crore) takes 26% of the budget and 40% of revenue receipts.</p></div>
+ <div class="recap"><b class="h">In 60 seconds</b><ul>
+ <li>Revenue receipts ₹35.33 L cr (+5.7% over RE); revenue spending ₹41.25 L cr → RD ₹5.92 L cr (1.5%).</li>
+ <li>Gross tax ₹44.04 L cr; states get ₹15.26 L cr; Centre's net tax ₹28.67 L cr.</li>
+ <li>Capital expenditure +11.5% to ₹12.22 L cr; grants for capital assets +59.9%.</li>
+ <li>Interest +10.2% to ₹14.04 L cr; defence ₹5.95 L cr; food subsidy ₹2.28 L cr.</li></ul></div>
+</div></div>
+<nav class="toc" aria-label="Sections"><a href="#baag">Budget at a Glance</a><a href="#def">Deficit statistics</a><a href="#fin">Financing the deficit</a><a href="#rec">Receipts</a><a href="#exp">Expenditure of GOI</a><a href="#maj">Major items</a><a href="#tr">Transfers to states</a><a href="#drill">Practice</a></nav>
+<section class="sec band" id="baag"><div class="wrap"><h2>Sheet 1: Budget at a Glance</h2><div id="t1"></div>
+ <div class="cols"><div class="f"><span class="t">Identities in this sheet</span>Total receipts (8) = revenue receipts (1) + capital receipts (4) = total expenditure (9).<br>Capital receipts (4) = recovery of loans (5) + other receipts (6) + borrowings (7).<br>FD (17) = 9 − (1+5+6) = borrowings (7).</div>
+ <div class="tip"><b>Effective capex</b> (14) = grants for capital assets (12) + capital account (13). <b>ERD</b> (16) = RD (15) − (12). <b>PD</b> (18) = FD (17) − interest (11).</div></div></div></section>
+<section class="sec band" id="def"><div class="wrap"><h2>Sheet 2: Deficit statistics</h2><div id="t2"></div></div></section>
+<section class="sec band" id="fin"><div class="wrap"><h2>Sources of financing the fiscal deficit</h2><div id="t3"></div><p class="note">Market borrowings are 69% of the 2026-27 deficit; "other receipts" turn negative (−₹45,801 crore).</p></div></section>
+<section class="sec band" id="rec"><div class="wrap"><h2>Sheet 3: Receipts</h2><div id="t4"></div>
+ <p class="note">".." in the source (IGST and GST compensation cess in later years) is shown as –. Total revenue receipts for 2024-25 read ₹30,36,619 crore here vs ₹30,36,613 crore in sheet 1 (rounding in the source).</p></div></section>
+<section class="sec band" id="exp"><div class="wrap"><h2>Sheet 4: Expenditure of Government of India</h2><div class="cols"><div id="t5"></div><div><h3 style="margin-top:0">Effective capital expenditure</h3><div id="t6"></div></div></div></div></section>
+<section class="sec band" id="maj"><div class="wrap"><h2>Expenditure of major items</h2><div id="t7"></div></div></section>
+<section class="sec band" id="tr"><div class="wrap"><h2>Sheet 5: Transfer of resources to states and UTs with legislature</h2><p class="note">This sheet has three columns: 2024-25 Actuals, 2025-26 RE, 2026-27 BE. Growth is BE over RE.</p><div id="t8"></div></div></section>
+<section class="sec band" id="drill"><div class="wrap"><h2>Practice calculations</h2><div class="cols"><div>
+ <details class="q"><summary>Revenue deficit 2026-27 from sheet 1?</summary><div class="a">41,25,494 − 35,33,150 = ₹5,92,344 crore (1.5% of GDP).</div></details>
+ <details class="q"><summary>Interest as % of revenue receipts, 2026-27?</summary><div class="a">14,03,972 / 35,33,150 = 39.7%.</div></details>
+ <details class="q"><summary>States' share as % of gross tax revenue?</summary><div class="a">15,26,255 / 44,04,086 = 34.7%.</div></details></div><div>
+ <details class="q"><summary>Growth in capital expenditure, BE 2026-27 over RE 2025-26?</summary><div class="a">(12,21,821 − 10,95,755) / 10,95,755 = 11.5%.</div></details>
+ <details class="q"><summary>Which tax grows fastest, BE 2026-27 over RE 2025-26?</summary><div class="a">Union excise duties: 3,88,910 vs 3,36,550, +15.6%. GST falls 2.6% as the compensation cess ends.</div></details>
+ <details class="q"><summary>Derive the implied GDP from FD 4.3%.</summary><div class="a">16,95,768 / 0.043 ≈ ₹394 lakh crore, consistent with the stated ₹393,00,393 crore.</div></details></div></div></div></section>
+<footer class="band"><div class="wrap"><div class="pager" id="pager"></div></div></footer>
+<script src="data/budget.js"></script><script src="js/site.js"></script>
+<script>{
+const B=window.BUDGET;
+const g=(a,b)=>(a==null||b==null||!b)?'–':((a-b)/Math.abs(b)*100).toFixed(1)+'%';
+const mk=(rows,tot,head,el,extra)=>{const T=tot;const out=rows.map(r=>{const a=[r[0],r[1],r[2],r[3],r[4],g(r[4],r[3]),T&&r[4]!=null?(r[4]/T*100).toFixed(1)+'%':'–'];if(extra)a.push(extra(r));a.cls=r[5]===1?'sub':r[5]===2?'tot':r[5]===4?'sub':(r[1]==null?'hd':'');return a});
+ table(document.getElementById(el),head||['Item','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','Share'],out,{textcols:[5,6,7],sign:1,cls:'stack'})};
+const TE=5347315;
+mk(B.baag,TE,['Item','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','Share of total','% of GDP'],'t1',r=>r[6]?r[6].join(' / '):'');
+mk(B.baag.filter(r=>r[6]),0,['Deficit','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','–','% of GDP (A / BE / RE / BE)'],'t2',r=>r[6].join(' / '));
+mk(B.fin,1695768,['Source','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','Share of FD'],'t3');
+mk(B.rec,TE,['Receipt','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','Share of total'],'t4');
+mk(B.exp,TE,['Category','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','Share'],'t5');
+mk(B.effcap,0,['Item','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','–'],'t6');
+mk(B.major.map(r=>r.concat([r[0]==='Grand Total'?2:0])),TE,['Item','2024-25 Actual','2025-26 BE','2025-26 RE','2026-27 BE','Growth vs RE','Share'],'t7');
+const tr=B.tr.map(r=>{const a=[r[0],r[1],r[2],r[3],g(r[3],r[2]),r[3]!=null?(r[3]/2620769*100).toFixed(1)+'%':'–'];a.cls=r[4]===1?'sub':r[4]===2?'tot':'';return a});
+table(document.getElementById('t8'),['Item','2024-25 Actual','2025-26 RE','2026-27 BE','Growth vs RE','Share of total'],tr,{textcols:[4,5],cls:'stack'});
+const R=[['Net tax to Centre',2866922,'var(--teal)'],['Non-tax revenue',666228,'#3c8d93'],['Loan recovery + other',118397,'#7a8a8e'],['Borrowings & other liabilities',1695768,'var(--brick)']];
+const E=[['Revenue spending excl. interest',4125494-1403972,'var(--teal)'],['Interest',1403972,'var(--brick)'],['Capital account',1221821,'#3c8d93']];
+const bar=(rs,t)=>'<b style="font-size:14px">'+t+'</b><div class="bal">'+rs.map(r=>'<span style="width:'+(r[1]/TE*100)+'%;background:'+r[2]+'">'+(r[1]/TE*100).toFixed(0)+'%</span>').join('')+'</div><div class="keys">'+rs.map(r=>'<span><i style="background:'+r[2]+'"></i>'+esc(r[0])+' ₹'+nf(r[1])+'</span>').join('')+'</div>';
+document.getElementById('bal').innerHTML=bar(R,'Receipts')+'<div style="height:16px"></div>'+bar(E,'Expenditure');
+}</script>
+</body></html>

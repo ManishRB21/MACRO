@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macro Exam Notes</title>
+<meta name="claude:search" content="A fast-revision study site for a macroeconomics exam built from eleven course files: RBI and monetary policy, an inflation-targeting case, fiscal policy, Union Budget 2026-27, inflation, the March 2026 CPI release and India's balance of payments. Home page with a card for each source page, progress tracking, and a one-page cheat sheet of formulas and key numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:14px 16px;min-height:170px;position:relative}
+.tile:hover,.tile:focus-visible{border-color:var(--teal);outline:none;box-shadow:0 0 0 1px var(--teal)}
+.tile b{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:20px;line-height:1.2}
+.tile .fig1{font-family:"Libre Caslon Text",Georgia,serif;font-size:30px;color:var(--teal);line-height:1}
+.tile small{color:var(--mute);font-size:13px;line-height:1.35}
+.tile .ok{position:absolute;top:12px;right:14px;font-size:13px;color:var(--good);font-weight:600}
+.prog{display:flex;align-items:center;gap:14px;margin:10px 0 0}
+.prog .tr{flex:1;height:10px;background:var(--teal3);border-radius:5px;overflow:hidden}.prog .fl{height:100%;background:var(--teal);width:0}
+.map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.map div{background:var(--bg);border:1px solid var(--rule);border-top:4px solid var(--teal);border-radius:8px;padding:10px 12px;font-size:14.5px}
+.map b{display:block;font-size:15.5px}
+@media(max-width:900px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.map{grid-template-columns:minmax(0,1fr)}}</style></head><body>
+<header class="top" id="top"></header>
+<div class="hero band"><div class="wrap" style="display:block">
+ <h1 style="max-width:22ch">Macroeconomics exam notes: ten study pages from your eleven files</h1>
+ <p>Each page covers one file completely: every slide, table and figure rewritten as scannable notes with charts, formula boxes and self-test questions. The two identical case PDFs share one page.</p>
+ <div class="prog"><span id="pt" class="note">0 of 10 studied</span><span class="tr"><span class="fl" id="pf"></span></span></div>
+ <div class="deck" id="deck" style="margin-top:16px"></div>
+ <p class="note" style="margin-top:10px">"Studied" ticks are saved in this browser only.</p>
+</div></div>
+<nav class="toc" aria-label="Sections"><a href="#map">How the topics connect</a><a href="#formulas">Formula sheet</a><a href="#numbers">Numbers to remember</a><a href="#order">Suggested order</a></nav>
+<section class="sec band" id="map"><div class="wrap"><h2>How the topics connect</h2><div class="map">
+ <div><b>Inflation</b>Measured by CPI (RBI's target index). March 2026: 3.40%. Causes: demand-pull, cost-push.<br><a href="inflation.html">Theory</a> · <a href="cpi.html">Data</a></div>
+ <div><b>Monetary policy</b>RBI keeps CPI at 4% ± 2% with repo, CRR, SLR, OMO; tight money cuts inflation, may cost jobs.<br><a href="rbi.html">Tools</a> · <a href="case.html">Case</a></div>
+ <div><b>Fiscal policy</b>Government spending, taxes and deficits shift AD; high deficits raise rates and inflation.<br><a href="fiscal.html">Theory</a> · <a href="budget.html">Budget</a> · <a href="budget-data.html">Tables</a></div>
+ <div><b>External sector</b>Current account + capital account = change in reserves; RBI manages the rupee's float.<br><a href="bop.html">Theory</a> · <a href="bop-statement.html">Sept 2026</a> · <a href="bop-data.html">History</a></div></div></div></section>
+<section class="sec band" id="formulas"><div class="wrap"><h2>Formula sheet</h2><div class="cols3">
+ <div class="f"><span class="t">Inflation from an index</span><span class="eq">π = (PIN<sub>t</sub> − PIN<sub>t−1</sub>) ÷ PIN<sub>t−1</sub> × 100</span></div>
+ <div class="f"><span class="t">GNP deflator</span><span class="eq">Nominal GNP ÷ Real GNP × 100</span></div>
+ <div class="f"><span class="t">Laspeyres index</span><span class="eq">Σ(R × W) ÷ ΣW × 100; R = P<sub>current</sub> ÷ P<sub>base</sub></span></div>
+ <div class="f"><span class="t">Nominal growth</span><span class="eq">≈ real growth + inflation</span></div>
+ <div class="f"><span class="t">Loanable funds after reserves</span><span class="eq">Deposits × (1 − CRR − SLR)</span></div>
+ <div class="f"><span class="t">Fiscal deficit</span><span class="eq">Total expenditure − (revenue receipts + non-debt capital receipts)</span></div>
+ <div class="f"><span class="t">Revenue / effective revenue deficit</span><span class="eq">RD = RE − RR; ERD = RD − grants for capital assets</span></div>
+ <div class="f"><span class="t">Primary deficit</span><span class="eq">PD = FD − interest payments</span></div>
+ <div class="f"><span class="t">Current account balance</span><span class="eq">CAB = X − M + NI + NT</span></div>
+ <div class="f"><span class="t">Overall BoP</span><span class="eq">CA + KA + errors &amp; omissions = −Δ(reserves entry)</span></div>
+ <div class="f"><span class="t">Effective capex</span><span class="eq">Capital expenditure + grants-in-aid for capital assets</span></div>
+ <div class="f"><span class="t">Quantity theory sketch (hyperinflation slide)</span><span class="eq">Price = money supply ÷ quantity of goods</span></div></div></div></section>
+<section class="sec band" id="numbers"><div class="wrap"><h2>Numbers to remember</h2><div class="cols">
+ <div class="scroll"><table><thead><tr><th>Fact</th><th class="n">Value</th></tr></thead><tbody>
+ <tr><td>RBI established / nationalised</td><td class="n">1 Apr 1935 / 1949</td></tr><tr><td>Inflation target (CPI)</td><td class="n">4% ± 2%</td></tr><tr><td>MPC members</td><td class="n">6</td></tr><tr><td>Repo / reverse repo (slides)</td><td class="n">6.5% / 3.35%</td></tr><tr><td>CRR / SLR (slides)</td><td class="n">3% / 18%</td></tr><tr><td>Inflation targeting adopted</td><td class="n">Feb 2015</td></tr><tr><td>CPI peak that broke the band (case)</td><td class="n">6.95%</td></tr><tr><td>CPI March 2026 (base 2024)</td><td class="n">3.40%</td></tr><tr><td>Desirable inflation: developed / developing</td><td class="n">2–3% / 4–5%</td></tr></tbody></table></div>
+ <div class="scroll"><table><thead><tr><th>Fact</th><th class="n">Value</th></tr></thead><tbody>
+ <tr><td>Budget size 2026-27 BE</td><td class="n">₹53,47,315 cr</td></tr><tr><td>Fiscal deficit 2026-27</td><td class="n">₹16,95,768 cr · 4.3%</td></tr><tr><td>Revenue / effective rev. / primary deficit</td><td class="n">1.5% / 0.3% / 0.7%</td></tr><tr><td>Capex / effective capex</td><td class="n">₹12.22 / ₹17.15 L cr</td></tr><tr><td>Interest share of each rupee</td><td class="n">20 paise</td></tr><tr><td>CAD Apr–Sep 2026</td><td class="n">−$25.8 bn</td></tr><tr><td>Overall BoP Apr–Sep 2026</td><td class="n">+$66.8 bn</td></tr><tr><td>Forex reserves, 13 Nov 2026</td><td class="n">$705.3 bn</td></tr><tr><td>Largest annual CAD (2012-13)</td><td class="n">−$88.2 bn</td></tr></tbody></table></div></div></div></section>
+<section class="sec band" id="order"><div class="wrap cols"><div><h2>Suggested order for a fast revision</h2><ol>
+ <li><a href="inflation.html">Inflation</a>: concepts and calculations first.</li><li><a href="rbi.html">RBI &amp; monetary policy</a>: tools and how they move inflation.</li><li><a href="case.html">The case</a>: apply it to India 2022–24.</li><li><a href="fiscal.html">Fiscal policy</a>, then <a href="budget.html">Budget 2026-27</a> and <a href="budget-data.html">its tables</a>.</li><li><a href="bop.html">Balance of payments</a>, then <a href="bop-statement.html">September 2026</a> and <a href="bop-data.html">the 26-year data</a>.</li><li><a href="cpi.html">CPI March 2026</a> to finish with the latest numbers.</li></ol></div>
+ <div class="card"><h3>On every page</h3><ul><li>An "In 60 seconds" recap at the top.</li><li>A row of section links to jump straight to a topic.</li><li>Formula boxes, worked examples and full source tables.</li><li>Self-test questions: tap an option to see the answer.</li><li>Previous / next links at the bottom.</li></ul></div></div></section>
+<footer class="band"><div class="wrap"><p class="note">Built from the files in your EXAM folder. Interpretive notes are marked as added; everything else comes from the files.</p></div></footer>
+<script src="js/site.js"></script>
+<script>{
+const K={"rbi.html":["53 slides","4% ± 2%","CPI target the MPC defends with repo, CRR, SLR and OMO"],"case.html":["Ivey case, 13 pages","6.95%","CPI peak in 2022 that triggered six repo hikes"],"fiscal.html":["22 slides","9.2%","India's fiscal deficit in FY 2021, the pandemic peak"],"budget.html":["PDF, 25 pages","₹53.47 L cr","Budget 2026-27, fiscal deficit 4.3% of GDP"],"budget-data.html":["Excel, 5 sheets","+11.5%","Growth in capital expenditure, BE 2026-27"],"inflation.html":["54 slides","170","Laspeyres index worked example: prices up 70%"],"cpi.html":["Press release, 10 pages","3.40%","CPI inflation, March 2026 (base 2024)"],"bop.html":["42 slides","X − M + NI + NT","Current account balance, plus 25 quiz questions"],"bop-statement.html":["RBI release, 1 page","+$66.8 bn","BoP surplus, April–September 2026"],"bop-data.html":["Excel, 26 years","−$88.2 bn","Largest current-account deficit (2012-13)"]};
+const d=getDone();let n=0;
+document.getElementById('deck').innerHTML=PAGES.slice(1).map(p=>{const k=K[p[0]],ok=!!d[p[0]];if(ok)n++;return '<a class="tile" href="'+p[0]+'">'+(ok?'<span class="ok">Studied ✓</span>':'')+'<small>'+esc(k[0])+'</small><b>'+esc(p[2])+'</b><span class="fig1">'+esc(k[1])+'</span><small>'+esc(k[2])+'</small></a>'}).join('');
+document.getElementById('pt').textContent=n+' of 10 studied';document.getElementById('pf').style.width=(n*10)+'%';
+}</script>
+</body></html>
